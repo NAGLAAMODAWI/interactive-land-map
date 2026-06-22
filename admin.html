@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Panel</title>
+    <style>
+
+        *{
+    box-sizing:border-box;
+}
+
+body{
+
+    margin:0;
+
+    min-height:100vh;
+
+    direction:rtl;
+
+    font-family:'Cairo',sans-serif;
+
+    background:
+    linear-gradient(
+        135deg,
+        #041f33,
+        #082d47,
+        #0b3f5f
+    );
+
+    padding:40px;
+}
+
+.dashboard{
+
+    max-width:1500px;
+
+    margin:auto;
+}
+
+/* ========================= */
+/* TOP CARD */
+/* ========================= */
+
+.top-card{
+
+    background:
+    rgba(4,35,55,.75);
+
+    backdrop-filter:blur(16px);
+
+    border:1px solid rgba(0,220,180,.55);
+
+    border-radius:35px;
+
+     padding:20px 30px;
+
+    margin-bottom:25px;
+
+    margin-bottom:35px;
+
+    box-shadow:
+    0 0 30px rgba(0,220,180,.08);
+
+     position:relative;
+}
+
+.header-info h1{
+
+    color:#fff;
+
+      font-size:34px;
+
+    margin-bottom:5px;
+}
+
+.header-info p{
+
+    color:rgba(255,255,255,.8);
+
+       font-size:16px;
+
+    margin:0;
+
+}
+
+/* ========================= */
+/* STATS */
+/* ========================= */
+
+.stats-row{
+
+    display:flex;
+
+    gap:25px;
+
+   .stats-row{
+
+    margin-top:20px;
+
+    margin-bottom:20px;
+
+    gap:15px;
+}
+}
+
+.stat-box{
+
+    flex:1;
+
+    height:80px;
+
+    border-radius:24px;
+
+    border:1px solid rgba(0,220,180,.25);
+
+    background:
+    rgba(5,30,50,.45);
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+    margin:10px
+}
+
+.stat-box span{
+
+    color:rgba(255,255,255,.75);
+
+    font-size:14px;
+}
+
+.stat-box strong{
+
+    color:white;
+
+     font-size:26px;
+
+    margin-top:4px;
+}
+
+.available-box strong{
+
+    color:#42f5b0;
+}
+
+.sold-box strong{
+
+    color:#ff5c5c;
+}
+
+/* ========================= */
+/* LOGOUT */
+/* ========================= */
+
+.logout-btn{
+
+    position:absolute;
+
+    top:20px;
+
+    left:20px;
+
+    width:140px;
+
+    height:45px;
+
+    border:none;
+
+    border-radius:14px;
+
+    background:#00c896;
+
+    color:white;
+
+    cursor:pointer;
+
+    font-size:14px;
+
+    font-weight:700;
+}
+
+.logout-icon{
+
+    display:none;
+}
+
+/* ========================= */
+/* TABLE */
+/* ========================= */
+
+.table-container{
+
+    background:
+    rgba(4,35,55,.75);
+
+    backdrop-filter:blur(16px);
+
+    border:1px solid rgba(0,220,180,.35);
+
+    border-radius:30px;
+
+    overflow:hidden;
+}
+
+.table-header{
+
+    display:grid;
+
+    grid-template-columns:
+    1fr 1fr 1fr;
+
+    text-align:center;
+
+    color:white;
+
+    font-size:32px;
+
+    font-weight:700;
+
+    padding:25px;
+
+    border-bottom:
+    1px solid rgba(255,255,255,.08);
+}
+
+/* ========================= */
+/* ROW */
+/* ========================= */
+
+.land-row{
+
+    display:grid;
+
+    grid-template-columns:
+    1fr 1fr 1fr;
+
+    align-items:center;
+
+    text-align:center;
+
+    padding:18px 25px;
+
+    border-bottom:
+    1px solid rgba(255,255,255,.06);
+}
+
+.land-number{
+
+    width:170px;
+
+    height:75px;
+
+    margin:auto;
+
+    border-radius:18px;
+
+    border:
+    1px solid rgba(0,220,180,.25);
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    color:white;
+
+    font-size:28px;
+
+    font-weight:700;
+}
+
+.current-status{
+
+    width:220px;
+
+    height:70px;
+
+    margin:auto;
+
+    border-radius:18px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:24px;
+
+    font-weight:700;
+}
+
+.available{
+
+    color:#42f5b0;
+
+    border:
+    1px solid rgba(66,245,176,.35);
+}
+
+.sold{
+
+    color:#ff5c5c;
+
+    border:
+    1px solid rgba(255,92,92,.35);
+}
+
+.status-select{
+
+    width:250px;
+
+    height:70px;
+
+    border:none;
+
+    border-radius:18px;
+
+    background:
+    rgba(5,30,50,.7);
+
+    color:white;
+
+    font-size:22px;
+
+    text-align:center;
+
+    border:
+    1px solid rgba(0,220,180,.25);
+}
+
+/* ========================= */
+/* SAVE */
+/* ========================= */
+
+.save-section{
+
+    text-align:center;
+
+    margin-top:35px;
+}
+
+.save-all-btn{
+
+    width:300px;
+
+    height:70px;
+
+    border:none;
+
+    border-radius:20px;
+
+    background:#00c896;
+
+    color:white;
+
+    font-size:24px;
+
+    font-weight:700;
+
+    cursor:pointer;
+}
+
+#adminMessage{
+
+    min-height:24px;
+
+    margin-top:15px;
+
+    text-align:center;
+
+    font-size:14px;
+
+    font-weight:600;
+}
+
+.error-message{
+
+    color:#ff6b6b;
+}
+
+.success-message{
+
+    color:#42f5b0;
+}
+/* ========================= */
+/* RESPONSIVE DESIGN for tablets */
+/* ========================= */
+@media (max-width: 1024px){
+
+    body{
+        padding:20px;
+    }
+
+    .header-info h1{
+        font-size:28px;
+    }
+
+    .stats-row{
+        gap:10px;
+    }
+
+    .table-header{
+        font-size:22px;
+    }
+
+    .land-number,
+    .current-status,
+    .status-select{
+
+        width:100%;
+
+        font-size:18px;
+    }
+
+}
+/* ========================= */
+/* RESPONSIVE DESIGN for mobile */
+/* ========================= */
+@media (max-width: 768px){
+
+    body{
+        padding:15px;
+    }
+
+    .top-card{
+
+        padding:20px;
+    }
+
+    .stats-row{
+
+        flex-direction:column;
+    }
+
+    .stat-box{
+
+        width:100%;
+    }
+
+    .table-header{
+
+        display:none;
+    }
+
+}
+
+@media (max-width: 768px){
+
+    .land-row{
+
+        display:flex;
+
+        flex-direction:column;
+
+        gap:12px;
+
+        padding:20px;
+
+        margin:15px;
+
+        border-radius:20px;
+
+        background:
+        rgba(255,255,255,.03);
+
+        border:
+        1px solid rgba(0,220,180,.15);
+    }
+
+}
+
+
+@media (max-width:768px){
+
+    .logout-btn{
+
+        display:none;
+    }
+
+    .logout-icon{
+
+        display:flex;
+
+        position:absolute;
+
+        top:15px;
+
+        left:15px;
+
+        width:40px;
+
+        height:40px;
+
+        border:none;
+
+        border-radius:50%;
+
+        background:#00c896;
+
+        color:white;
+
+        font-size:18px;
+
+        cursor:pointer;
+
+        align-items:center;
+
+        justify-content:center;
+    }
+
+}
+ </style>
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <div class="top-card">
+
+        <div class="header-info">
+
+            <h1>إدارة الأراضي</h1>
+
+            <p>تغيير حالة الأراضي المعروضة</p>
+
+        </div>
+
+        <div class="stats-row">
+
+            <div class="stat-box">
+                <span>إجمالي الأراضي</span>
+                <strong id="totalCount">0</strong>
+            </div>
+
+            <div class="stat-box available-box">
+                <span>متاحة</span>
+                <strong id="availableCount">0</strong>
+            </div>
+
+            <div class="stat-box sold-box">
+                <span>مباعة</span>
+                <strong id="soldCount">0</strong>
+            </div>
+
+        </div>
+
+        <button class="logout-btn" onclick="logout()">
+            تسجيل الخروج
+        </button>
+        <button class="logout-icon" onclick="logout()">
+    ⎋
+</button>
+
+    </div>
+
+
+    <div class="table-container">
+
+        <div class="table-header">
+
+            <div>رقم الأرض</div>
+
+            <div>الحالة الحالية</div>
+
+            <div>تغيير الحالة</div>
+
+        </div>
+
+        <div id="landsGrid"></div>
+
+    </div>
+
+
+    <div class="save-section">
+<div id="adminMessage"></div>
+       <button class="save-all-btn"onclick="saveAllChanges()">
+  حفظ التغييرات
+</button>
+
+    </div>
+
+</div>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.108.2/dist/umd/supabase.min.js"></script>
+<script src="admin.js"></script>
+</body>
+</html>

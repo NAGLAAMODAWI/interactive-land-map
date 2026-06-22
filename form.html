@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+ <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.108.2/dist/umd/supabase.min.js"></script>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>طلب استفسار</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    font-family:'Cairo',sans-serif;
+
+    background:#071c2c;
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:20px;
+}
+
+.form-card{
+
+    width:100%;
+
+    max-width:500px;
+
+    background:#0d2538;
+
+    border:1px solid rgba(0,200,150,.25);
+
+    border-radius:24px;
+
+    padding:30px;
+}
+
+h2{
+
+    color:#fff;
+
+    text-align:center;
+
+    margin-bottom:25px;
+}
+
+.form-group{
+
+    margin-bottom:18px;
+}
+
+label{
+
+    display:block;
+
+    color:#fff;
+
+    margin-bottom:8px;
+
+    font-size:14px;
+}
+
+input,
+textarea{
+
+    width:100%;
+
+    border:none;
+
+    border-radius:12px;
+
+    padding:14px;
+
+    background:#132f45;
+
+    color:white;
+
+    font-size:15px;
+}
+
+textarea{
+
+    resize:none;
+
+    height:120px;
+}
+
+.land-id{
+
+    background:#18394f;
+}
+
+button{
+
+    width:100%;
+
+    height:52px;
+
+    border:none;
+
+    border-radius:14px;
+
+    background:#00c896;
+
+    color:white;
+
+    font-size:16px;
+
+    font-weight:700;
+
+    cursor:pointer;
+}
+
+#message{
+
+    text-align:center;
+
+    margin-top:15px;
+
+    min-height:20px;
+}
+
+.error{
+
+    color:#ff6b6b;
+}
+
+.success{
+
+    color:#42f5b0;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="form-card">
+
+    <h2>طلب تواصل</h2>
+
+    <div class="form-group">
+
+        <label>رقم الأرض</label>
+
+        <input
+            type="text"
+            id="landNo"
+            class="land-id"
+            readonly>
+
+    </div>
+
+    <div class="form-group">
+
+        <label>الاسم</label>
+
+        <input
+            type="text"
+            id="customerName" required oninput="this.value=this.value.replace(/[0-9]/g,'')">
+
+    </div>
+
+    <div class="form-group">
+
+        <label>رقم الجوال</label>
+
+        <input
+            type="tel"
+            id="customerPhone" required oninput="this.value=this.value.replace(/[^0-9]/g,'')">
+
+    </div>
+
+    <div class="form-group">
+
+        <label>ملاحظات</label>
+
+        <textarea
+            id="customerNotes"></textarea>
+
+    </div>
+
+    <button onclick="sendWhatsApp()">
+        إرسال الطلب
+    </button>
+
+    <div id="message"></div>
+
+</div>
+
+<script>
+
+// =================== Supabase Initialization ===================
+const supbaseUrl = "https://ntemuldvycqyjketsnve.supabase.co";
+
+const supbaseKey = "sb_publishable_Oe9SSe1kpEDutwxEFdal5g_QNSEiQMJ";
+
+const db = window.supabase.createClient(
+  supbaseUrl,
+  supbaseKey
+);
+//console.log("Supabase client initialized:", db);
+const selectedUnit =
+    JSON.parse(
+        localStorage.getItem("selectedUnit")
+    );
+
+if(selectedUnit){
+
+    document.getElementById("landNo").value =
+        selectedUnit.land_NO || selectedUnit.id;
+}
+
+async function sendWhatsApp(){
+
+    const name =
+        document.getElementById("customerName").value.trim();
+
+    const phone =
+        document.getElementById("customerPhone").value.trim();
+
+    const notes =
+        document.getElementById("customerNotes").value.trim();
+
+    const landNo =
+        document.getElementById("landNo").value;
+
+    const msg =
+        document.getElementById("message");
+
+         // هنا التحقق
+
+    if (!name) {
+
+        msg.className = "error";
+
+        msg.textContent = "يرجى إدخال الاسم";
+
+        return;
+    }
+
+    if (!phone) {
+
+        msg.className = "error";
+
+        msg.textContent = "يرجى إدخال رقم الجوال";
+
+        return;
+    }
+
+    if (!/^[\u0600-\u06FFa-zA-Z\s]+$/.test(name)) {
+
+        msg.className = "error";
+
+        msg.textContent =
+            "الاسم يجب أن يحتوي على أحرف فقط";
+
+        return;
+    }
+
+    if (!/^[0-9]+$/.test(phone)) {
+
+        msg.className = "error";
+
+        msg.textContent =
+            "رقم الجوال يجب أن يحتوي على أرقام فقط";
+
+        return;
+    }
+
+    if(!name){
+
+        msg.className = "error";
+
+        msg.textContent =
+            "يرجى إدخال الاسم";
+
+        return;
+    }
+
+    if(!phone){
+
+        msg.className = "error";
+
+        msg.textContent =
+            "يرجى إدخال رقم الجوال";
+
+        return;
+    }
+
+    const { error } = await db
+  .from("customer_requests")
+  .insert([
+    {
+      land_id: selectedUnit.id,
+      land_no: landNo,
+      customer_name: name,
+      customer_phone: phone,
+      notes: notes
+    }
+  ]);
+
+if (error) {
+
+  msg.className = "error";
+
+  msg.textContent =
+    "فشل حفظ الطلب";
+
+  console.error(error);
+
+  return;
+}
+    const text =
+
+`استفسار جديد
+
+رقم الأرض: ${landNo}
+
+الاسم: ${name}
+
+الجوال: ${phone}
+
+ملاحظات: ${notes}`;
+
+    const whatsappNumber =
+        "9665XXXXXXXX";
+
+    window.open(
+
+        `https://wa.me/966505993078?text=${encodeURIComponent(text)}`,
+
+        "_blank"
+    );
+
+    msg.className = "success";
+
+    msg.textContent =
+        "تم إرسال الطلب بنجاح";
+        document.getElementById("customerName").value = "";
+document.getElementById("customerPhone").value = "";
+document.getElementById("customerNotes").value = "";
+
+
+
+}
+
+</script>
+
+</body>
+
+</html>

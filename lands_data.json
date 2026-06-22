@@ -1,0 +1,40 @@
+{
+  "lands": [
+    {
+      "id": 1,
+      "status": "sold",
+      "land_Space": 500,
+      "land_NO": "A-123",
+      "land_Price": 100000,
+      "land_Directions": "جنوب , شرق , شمال",
+      "land_Lenght": "250 M * 300 M"
+    },
+    {
+      "id": 2,
+      "status": "available",
+      "land_Space": 750,
+      "land_NO": "A-124",
+      "land_Price": 150000,
+      "land_Directions": "جنوب , شمال",
+      "land_Lenght": "100 M * 100 M"
+    },
+    {
+      "id": 3,
+      "status": "sold",
+      "land_Space": 620,
+      "land_NO": "A-125",
+      "land_Price": 1300000,
+      "land_Directions": "جنوب , شمال",
+      "land_Lenght": "150 M * 150 M"
+    },
+    {
+      "id": 4,
+      "status": "available",
+      "land_Space": 900,
+      "land_NO": "A-126",
+      "land_Price": 200000,
+      "land_Directions": "جنوب , غرب , شمال",
+      "land_Lenght": "120 M * 120 M"
+    }
+  ]
+}

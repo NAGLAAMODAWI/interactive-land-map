@@ -52,8 +52,9 @@ menuItem_F9841AA3_EFF1_2079_419A_83CF05E93B39.label = Created By
 ## Skin
 
 ### Button
-Button_E9DE0E03_E662_E997_41E8_905EB2CEC987_mobile.label = Admin Login 
+Button_E9DE0E03_E662_E997_41E8_905EB2CEC987_mobile.pressedLabel = Admin Login 
 Button_E9DE0E03_E662_E997_41E8_905EB2CEC987.label = Admin Login 
+Button_E9DE0E03_E662_E997_41E8_905EB2CEC987_mobile.label = Admin Login 
 Button_FAA89347_EA33_3C75_41EC_9351897BDEA3.label = طلب الأرض
 Button_FAA89347_EA33_3C75_41EC_9351897BDEA3_mobile.label = طلب الأرض
 

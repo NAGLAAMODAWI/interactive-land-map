@@ -4,10 +4,14 @@
 
 ### URL
 WebFrame_F9CCE213_EA11_3FED_41EC_D63641116F73.url = form.html
+WebFrame_F9CCE213_EA11_3FED_41EC_D63641116F73_mobile.url = form.html
 LinkBehaviour_B2F608B2_A3C3_9C04_4182_557CA5B8397E.source = https://maps.app.goo.gl/ZJa4o4BVBMAVdH816
-LinkBehaviour_ADB59062_BC01_1F1B_41B9_973BB272E8D8.source = https://naglaamodawi.github.io/Naglaa/
+LinkBehaviour_E0C08ADB_EFB1_21C9_41ED_19837D6FB844.source = https://maps.app.goo.gl/ZJa4o4BVBMAVdH816
+LinkBehaviour_FA9A3A32_EFF6_E058_41E6_F458ACBFDA15.source = https://naglaamodawi.github.io/Naglaa/
 LinkBehaviour_ADD96B00_BC7F_6116_41B7_D7C8C9484ABA.source = https://naglaamodawi.github.io/Naglaa/
+LinkBehaviour_ADB59062_BC01_1F1B_41B9_973BB272E8D8.source = https://naglaamodawi.github.io/Naglaa/
 LinkBehaviour_F47B30A7_E662_FA9E_41C5_9D03ED66BD4B.source = login.html
+LinkBehaviour_FE992243_EFB1_2038_41E4_2A525B36D0B7.source = login.html
 
 ## Hotspot
 
@@ -40,27 +44,44 @@ imlevel_D4DA455A_C5F6_8C89_41B2_AE9975D1AB7A.url = media/panorama_13C78E09_012C_
 ### Title
 panorama_13C78E09_012C_CC57_414A_8E655B7BE0B3.label = Land
 
+## Right Click Menu
+
+### Text
+menuItem_F9841AA3_EFF1_2079_419A_83CF05E93B39.label = Created By
+
 ## Skin
 
 ### Button
+Button_E9DE0E03_E662_E997_41E8_905EB2CEC987_mobile.label = Admin Login 
 Button_E9DE0E03_E662_E997_41E8_905EB2CEC987.label = Admin Login 
 Button_FAA89347_EA33_3C75_41EC_9351897BDEA3.label = طلب الأرض
+Button_FAA89347_EA33_3C75_41EC_9351897BDEA3_mobile.label = طلب الأرض
 
 ### Label
-Label_AC79D0C6_BC07_1F1A_41D7_8F527D03EDAD.text = Developed By Naglaa
 Label_AC79D0C6_BC07_1F1A_41D7_8F527D03EDAD_mobile.text = Developed By Naglaa
+Label_AC79D0C6_BC07_1F1A_41D7_8F527D03EDAD.text = Developed By Naglaa
+Label_90F00ED1_84EF_5D0B_41DF_890932E957BA_mobile.text = الأطوال
 Label_90F00ED1_84EF_5D0B_41DF_890932E957BA.text = الأطوال
+Label_90898438_84EF_6D78_41D8_17A7601119F2_mobile.text = السعر
 Label_90898438_84EF_6D78_41D8_17A7601119F2.text = السعر
+Label_970D3804_84E2_E508_41DF_8A304CBAFC0D_mobile.text = المساحة
 Label_970D3804_84E2_E508_41DF_8A304CBAFC0D.text = المساحة
+Label_90E90804_84EF_A509_41DF_CD3CCD7425F5_mobile.text = الواجهة
 Label_90E90804_84EF_A509_41DF_CD3CCD7425F5.text = الواجهة
 Label_9C90A72C_8EDB_64E7_41A4_F922D99E42F4.text = رقم الأرض 
-Label_90FF2ED1_84EF_5D0B_41B8_71247AC3FEEC.text = مساحة الارض
-Label_90E96803_84EF_A50F_41AA_6FB37F4068F1.text = مساحة الارض
-Label_9089F433_84EF_6D08_4177_2D8615CF23AE.text = مساحة الارض
+Label_9C90A72C_8EDB_64E7_41A4_F922D99E42F4_mobile.text = رقم الأرض 
+Label_90FF2ED1_84EF_5D0B_41B8_71247AC3FEEC_mobile.text = مساحة الارض
 Label_97A8AC2E_84E2_FD19_41B2_C8A0219A8CC4.text = مساحة الارض
+Label_9089F433_84EF_6D08_4177_2D8615CF23AE_mobile.text = مساحة الارض
+Label_90E96803_84EF_A50F_41AA_6FB37F4068F1.text = مساحة الارض
+Label_97A8AC2E_84E2_FD19_41B2_C8A0219A8CC4_mobile.text = مساحة الارض
+Label_90FF2ED1_84EF_5D0B_41B8_71247AC3FEEC.text = مساحة الارض
+Label_90E96803_84EF_A50F_41AA_6FB37F4068F1_mobile.text = مساحة الارض
+Label_9089F433_84EF_6D08_4177_2D8615CF23AE.text = مساحة الارض
 
 ### Multiline Text
 HTMLText_BDC6EAF7_ADC1_D376_41DE_8C28EBB3E2C5.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:right;font-size:30px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:30px;font-family:'Calibri';"><B>عن الأراضي</B></SPAN></SPAN></DIV><p STYLE="margin:0; line-height:17px;"><BR STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:12px;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="line-height:149%;text-align:right;font-size:17px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:17px;font-family:'Calibri';"><B>نوفر لكم مجموعة مختلفة من الأراضي المميزة بمواقع استراتيجية و خدمات متكاملة تناسب مختلف الإستخدامات السكنية و التجارية و الإستثمارية </B></SPAN></SPAN></DIV></div>
+HTMLText_BDC6EAF7_ADC1_D376_41DE_8C28EBB3E2C5_mobile.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:right;font-size:15px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:15px;font-family:'Calibri';"><B>عن الأراضي</B></SPAN></SPAN></DIV><p STYLE="margin:0; line-height:8.5px;"><BR STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-size:6px;font-family:Arial, Helvetica, sans-serif;"/></p><DIV STYLE="line-height:149%;text-align:right;font-size:8.5px;"><SPAN STYLE="display:inline-block; letter-spacing:0px; white-space:pre-wrap;color:#000000;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:8.5px;font-family:'Calibri';"><B>نوفر لكم مجموعة مختلفة من الأراضي المميزة بمواقع استراتيجية و خدمات متكاملة تناسب مختلف الإستخدامات السكنية و التجارية و الإستثمارية </B></SPAN></SPAN></DIV></div>
 
 ## Tour
 

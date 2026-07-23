@@ -1,24 +1,25 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <title>مخطط الأراضي</title>
+   
+ <title>مخطط الأراضي</title>
     <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
     <meta name="viewport" id="metaViewport" content="user-scalable=no, initial-scale=1, width=device-width, viewport-fit=cover" data-tdv-general-scale="0.5"/>
     <meta name="apple-mobile-web-app-capable" content="yes"/>
         <meta name="description" content="استكشف الأراضي السكنية المتاحة للبيع مع عرض تفاعلي للمخطط والأسعار والمساحات ومعلومات الحجز المباشر.">
     <meta name="apple-mobile-web-app-status-bar-style" content="default">
-    <script src="lib/tdvplayer.js?v=1782170576512"></script>
-    <link rel="preload" href="locale/en.txt?v=1782170576512" as="fetch" crossorigin="anonymous"/>
-	<link rel="preload" href="script.js?v=1782170576512" as="script"/>
-	<link rel="preload" href="media/panorama_13C78E09_012C_CC57_414A_8E655B7BE0B3_0/r/3/0_0.webp?v=1782170576512" as="image"/>
-	<link rel="preload" href="media/panorama_13C78E09_012C_CC57_414A_8E655B7BE0B3_0/l/3/0_0.webp?v=1782170576512" as="image"/>
-	<link rel="preload" href="media/panorama_13C78E09_012C_CC57_414A_8E655B7BE0B3_0/u/3/0_0.webp?v=1782170576512" as="image"/>
-	<link rel="preload" href="media/panorama_13C78E09_012C_CC57_414A_8E655B7BE0B3_0/d/3/0_0.webp?v=1782170576512" as="image"/>
-	<link rel="preload" href="media/panorama_13C78E09_012C_CC57_414A_8E655B7BE0B3_0/f/3/0_0.webp?v=1782170576512" as="image"/>
-	<link rel="preload" href="media/panorama_13C78E09_012C_CC57_414A_8E655B7BE0B3_0/b/3/0_0.webp?v=1782170576512" as="image"/>
+    <script src="lib/tdvplayer.js?v=1784822764986"></script>
+    <link rel="preload" href="locale/en.txt?v=1784822764986" as="fetch" crossorigin="anonymous"/>
+	<link rel="preload" href="script.js?v=1784822764986" as="script"/>
+	<link rel="preload" href="media/panorama_13C78E09_012C_CC57_414A_8E655B7BE0B3_0/r/3/0_0.webp?v=1784822764986" as="image"/>
+	<link rel="preload" href="media/panorama_13C78E09_012C_CC57_414A_8E655B7BE0B3_0/l/3/0_0.webp?v=1784822764986" as="image"/>
+	<link rel="preload" href="media/panorama_13C78E09_012C_CC57_414A_8E655B7BE0B3_0/u/3/0_0.webp?v=1784822764986" as="image"/>
+	<link rel="preload" href="media/panorama_13C78E09_012C_CC57_414A_8E655B7BE0B3_0/d/3/0_0.webp?v=1784822764986" as="image"/>
+	<link rel="preload" href="media/panorama_13C78E09_012C_CC57_414A_8E655B7BE0B3_0/f/3/0_0.webp?v=1784822764986" as="image"/>
+	<link rel="preload" href="media/panorama_13C78E09_012C_CC57_414A_8E655B7BE0B3_0/b/3/0_0.webp?v=1784822764986" as="image"/>
 	<meta name="description" content="Virtual Tour"/>
 	<meta name="theme-color" content="#081F2E"/>
-    <script src="script.js?v=1782170576512"></script>
+    <script src="script.js?v=1784822764986"></script>
     <style type="text/css">
         html, body { height:100%; width:100%; height:100vh; width:100vw; margin:0; padding:0; overflow:hidden; }
         .fill-viewport { position:fixed; top:0; left:0; right:0; bottom:0; padding:0; margin:0; overflow: hidden; }
@@ -27,12 +28,12 @@
         #viewer { z-index:1; }
         #preloadContainer { z-index:2; opacity:0; background-color:rgba(8,31,46,0.74); transition: opacity 0.5s; -webkit-transition: opacity 0.5s; -moz-transition: opacity 0.5s; -o-transition: opacity 0.5s;}
     </style>
-    <link rel="stylesheet" href="fonts.css?v=1782170576512">
+    <link rel="stylesheet" href="fonts.css?v=1784822764986">
 </head>
 <body>
-    <div id="preloadContainer" class="fill-viewport"><div style="z-index: 4; position: absolute; overflow: hidden; left: 0%; top: 50%; width: 100.00%; height: 10.00%" ><div style="text-align:left; color:#000; "><DIV STYLE="text-align:center;font-size:2.5335320417287632vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#777777;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:2.53vmin;font-family:'Calibri';"><B>Loading ....  </B></SPAN></SPAN></DIV></div></div></div>
+    <div id="preloadContainer" class="fill-viewport"><div style="z-index: 4; position: absolute; overflow: hidden; left: 0%; top: 50%; width: 100.00%; height: 10.00%" ><div style="text-align:left; color:#000; "><DIV STYLE="text-align:center;font-size:2.5335320417287637vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#777777;font-family:Arial, Helvetica, sans-serif;"><SPAN STYLE="color:#ffffff;font-size:2.53vmin;font-family:'Calibri';"><B>Loading ....  </B></SPAN></SPAN></DIV></div></div></div>
     <div id="viewer" class="fill-viewport"></div>
-     <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.108.2/dist/umd/supabase.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.108.2/dist/umd/supabase.min.js"></script>
     <script type="module" src = "custum.js"></script>
 </body>
 </html>

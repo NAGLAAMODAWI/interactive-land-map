@@ -1,0 +1,11 @@
+
+ <title>مخطط الأراضي</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    <meta name="viewport" id="metaViewport" content="user-scalable=no, initial-scale=1, width=device-width, viewport-fit=cover" data-tdv-general-scale="0.5"/>
+    <meta name="apple-mobile-web-app-capable" content="yes"/>
+        <meta name="description" content="استكشف الأراضي السكنية المتاحة للبيع مع عرض تفاعلي للمخطط والأسعار والمساحات ومعلومات الحجز المباشر.">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.108.2/dist/umd/supabase.min.js"></script>
+    <script type="module" src = "custum.js"></script>
